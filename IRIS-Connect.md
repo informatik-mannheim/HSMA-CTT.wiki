@@ -32,8 +32,8 @@ Variante ausdrücklich empfohlen wird, da die Konfiguration so deutlich leichter
 2. EPS lokal zum Laufen bringen (über Linux command line or Desktop GUI
 3. Testen, ob Verbindung zum EPS funktioniert
 4. Schnittstellenmethoden des EPS implementieren
-* * Raumdaten posten
-* * createDataRequest() methode implementieren um Datenanfragen zu bearbeiten
-* * submitGeustList() methode implementiern um Daten an das Gesundheitsamt zu senden
+ * Raumdaten posten
+ * createDataRequest() methode implementieren um Datenanfragen zu bearbeiten
+ * submitGeustList() methode implementiern um Daten an das Gesundheitsamt zu senden
 5. Implementierung testen
 
