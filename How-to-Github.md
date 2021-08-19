@@ -28,24 +28,28 @@ Git workflow explained: https://www.atlassian.com/git/tutorials/comparing-workfl
 - [ ] code formatted?
 - [ ] unnecessary comments removed?
 - [ ] printout statements removed?
-- [ ] If you made backend changes: Did all test have passed? Do you need to adjust some tests or write knew ones?
-- [ ] If you made frontend changes: did you test the UI on different devices/ browser (firefox, chrom, iphone, android phone)?
+- [ ] If you made backend changes: Did all tests have passed? Do you need to adjust some tests or write knew ones?
+- [ ] If you made frontend changes: Did you test the UI on different devices/ browser (firefox, chrom, iphone, android phone)?
 - [ ] Is your code easy to understand or do you need to insert some comments?
+- [ ] explain the issue for the reviewer and your steps to solve the issue => makes it a lot more easy for the reviewer
+- [ ] label your pull request (frontend/ backend/ testing/ styling/ sql/...)
+
 # pull request review
 ### pull request review practice
-* bevor neues ticket angefangen wird offene pull requests anschauen, anhand label raussuchen was man sich zutraut
-* sich selbst als reviewer assignen
-* label your pull request (frontend/ backend/ testing/ styling/ sql/...)
-*  wenn größere Logik probleme beim Nachvollziehen ⇒ Code walkthrough und gegenfalls weiteren reviewer hinzufügen wenn man sich vor mergen noch unsicher ist
-* bei größeren Problemen, z.B. Merge conflicts in Discord nachfragen ansonsten in Github kommentieren
+* Bevor starting a knew ticket everybode has to look at the current opened pull requests and decide with the help of the labels what you can do (If later you feel like this is to complicated for you that's no problem you can always add a reviewer later)
+* pick out a pull request and assign your self so that no two people work on the same ticket
+* pull remote branch and test it
+* review line by line and add comments in github if necessary
+* If you have problems of understanding ask for a code walkthrough with the author of the pull request, if you are still unsure you can ask a second reviewer, ask for help on dicord
+* If you have questions/ problems that you want to assign for everybody ask on discord, if you have small questions that the author can answer ask directly on github to keep the conversation at one place
 
-### review checklist
+### pull request review checklist
 
 - [ ] do all tests work
 - [ ] do we need additional tests
-- [ ] double code
+- [ ] Is there double code
 - [ ] all unnecessary comments removed for example left printouts
-- [ ] do names make sense/ are intuitive
+- [ ] do the names make sense/ are intuitive, easy to understand
 - [ ] Are the naming conventions appropriate?
 - [ ] Are there enough comments inline with the code?
 - [ ] can anything be simplified
