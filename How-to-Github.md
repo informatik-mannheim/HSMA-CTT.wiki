@@ -1,21 +1,21 @@
-# git workflow
+# Git workflow
 
-1. checkout to dev and pull latest changes
+1. Checkout to dev and pull latest changes
 
-2. create feature branch from dev branch
+2. Create feature branch from dev branch
 
-3. write code, commit frequently, push changes to remote
+3. Write code, commit frequently, push changes to remote
 
-4. create pull request
+4. Create pull request
 
-5. review pull request, request changes if necessar and implement requested changes
+5. Review pull request, request changes if necessary and implement requested changes
 
-6. merge to dev
+6. Merge to dev
 
-7. delete branch
+7. Delete branch
 
-### ressources
-If your knew to git here are some good ressources to get to know the basics:
+### Resources
+If your new to git here are some good resources to get to know the basics:
 
 Git basics: https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/
 
@@ -24,7 +24,7 @@ Git basics: https://www.youtube.com/watch?v=IHaTbJPdB-s](https://www.youtube.com
 Git workflow explained: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 Guide to pull requests: https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests
 
-# pull request checklist
+# Pull request checklist
 
 - [ ] code formatted?
 - [ ] unnecessary comments removed?
@@ -37,20 +37,20 @@ Guide to pull requests: https://www.atlassian.com/blog/git/written-unwritten-gui
 
 # pull request review
 
-### Ressources:
+### Resources:
 
-How to do a review in github: https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request
-### pull request review practice
-- Bevor starting a knew ticket you have to look at the current opened pull requests and decide with the help of the labels what you can do (If later you feel like this is to complicated for you that's no problem you can always add a reviewer later)
-- pick out a pull request and assign yourself so that no two people work on the same ticket
-- pull remote branch and test it local
-- review line by line ([best in the github webpage](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request)) and add comments if necessary
+How to do a review on GitHub: https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request
+### Pull request review practice
+- Before starting a new ticket you have to look at the current opened pull requests and decide with the help of the labels (such as [good first issue](https://github.com/informatik-mannheim/HSMA-CTT/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)) what you can do (If later you feel like this is to complicated for you that's no problem you can always add a reviewer later)
+- [Pick out an issue](https://github.com/informatik-mannheim/HSMA-CTT/issues) and assign yourself so that no two people work on the same ticket
+- Pull remote branch and test it local
+- Review line by line ([best in the GitHub webpage](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request)) and add comments if necessary
 - If you have problems to understand the code there are 3 steps to get help
   - ask the author => add a comment to the line(s) you don't understand (maybe this is a sign that the code is written to complicated and there is a better way)
-  - If you feel like you have bigger understanding problems and it's not just about specific lines and more about the general logic begind ask for a code walkthrough with the author of the pull request
-  - if you (and the author) are still unsure and don't want to merge yet you can ask for a second reviewer, ask for help on dicord to adress everyone
+  - If you feel like you have bigger problems understanding the code and it's not just about specific lines, but more about the general logic, ask for a code walk-through with the author of the pull request
+  - if you (and the author) are still unsure and don't want to merge yet you can ask for a second reviewer, ask for help on discord to address everyone
 * If everything looks fine and tests have passed/ requested changes have been made the reviewer merges the branch with dev
-* If you have questions/ problems that you want to assign for everybody ask on discord and add a link to the pull request, if you have small questions that the author can answer ask directly on github to keep the conversation at one place
+* If you have questions/ problems that you want to assign for everybody ask on discord and add a link to the pull request, if you have small questions that the author can answer ask directly on GitHub to keep the conversation at one place
 
 ### pull request review checklist
 
@@ -62,6 +62,6 @@ How to do a review in github: https://docs.github.com/en/github/collaborating-wi
 - [ ] Are there enough comments inline with the code?
 - [ ] Can anything be simplified?
 - [ ] test the feature local 
-- [ ] test also different browsers (firefox, chrom, Safari, different smartphone sizes) for ui bugs
+- [ ] test also different browsers (Firefox, Chrome, Safari, different smartphone sizes) for UI bugs
 
-ps. If you have any suggestions/ ideas to make this process better/ additional ressource links just edit the file and add it directly or ask on discord.
+PS: If you have any suggestions/ ideas to make this process better/ additional resources, links just edit the file and add it directly or ask on discord.
