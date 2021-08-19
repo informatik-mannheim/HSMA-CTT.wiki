@@ -49,6 +49,7 @@ How to do a review in github: https://docs.github.com/en/github/collaborating-wi
   - ask the author => add a comment to the line(s) you don't understand (maybe this is a sign that the code is written to complicated and there is a better way)
   - If you feel like you have bigger understanding problems and it's not just about specific lines and more about the general logic begind ask for a code walkthrough with the author of the pull request
   - if you (and the author) are still unsure and don't want to merge yet you can ask for a second reviewer, ask for help on dicord to adress everyone
+* If everything looks fine and tests have passed/ requested changes have been made the reviewer merges the branch with dev
 * If you have questions/ problems that you want to assign for everybody ask on discord and add a link to the pull request, if you have small questions that the author can answer ask directly on github to keep the conversation at one place
 
 ### pull request review checklist
