@@ -22,6 +22,7 @@ Git basics: https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-1
 Git basics: https://www.youtube.com/watch?v=IHaTbJPdB-s](https://www.youtube.com/watch?v=IHaTbJPdB-s
 
 Git workflow explained: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+Guide to pull requests: https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests
 
 # pull request checklist
 
@@ -29,29 +30,35 @@ Git workflow explained: https://www.atlassian.com/git/tutorials/comparing-workfl
 - [ ] unnecessary comments removed?
 - [ ] printout statements removed?
 - [ ] If you made backend changes: Did all tests have passed? Do you need to adjust some tests or write knew ones?
-- [ ] If you made frontend changes: Did you test the UI on different devices/ browser (firefox, chrom, iphone, android phone)?
+- [ ] If you made frontend changes: Did you test the UI on different devices/ browsers (firefox, chrom, iphone, android phone)?
 - [ ] Is your code easy to understand or do you need to insert some comments?
 - [ ] explain the issue for the reviewer and your steps to solve the issue => makes it a lot more easy for the reviewer
 - [ ] label your pull request (frontend/ backend/ testing/ styling/ sql/...)
 
 # pull request review
+
+### Ressources:
+
+How to do a review in github: https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request
 ### pull request review practice
-* Bevor starting a knew ticket everybode has to look at the current opened pull requests and decide with the help of the labels what you can do (If later you feel like this is to complicated for you that's no problem you can always add a reviewer later)
-* pick out a pull request and assign your self so that no two people work on the same ticket
-* pull remote branch and test it
-* review line by line and add comments in github if necessary
-* If you have problems of understanding ask for a code walkthrough with the author of the pull request, if you are still unsure you can ask a second reviewer, ask for help on dicord
-* If you have questions/ problems that you want to assign for everybody ask on discord, if you have small questions that the author can answer ask directly on github to keep the conversation at one place
+- Bevor starting a knew ticket you have to look at the current opened pull requests and decide with the help of the labels what you can do (If later you feel like this is to complicated for you that's no problem you can always add a reviewer later)
+- pick out a pull request and assign yourself so that no two people work on the same ticket
+- pull remote branch and test it local
+- review line by line ([best in the github webpage](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request)) and add comments if necessary
+- If you have problems to understand the code there are 3 steps to get help
+  - ask the author => add a comment to the line(s) you don't understand (maybe this is a sign that the code is written to complicated and there is a better way)
+  - If you feel like you have bigger understanding problems and it's not just about specific lines and more about the general logic begind ask for a code walkthrough with the author of the pull request
+  - if you (and the author) are still unsure and don't want to merge yet you can ask for a second reviewer, ask for help on dicord to adress everyone
+* If you have questions/ problems that you want to assign for everybody ask on discord and add a link to the pull request, if you have small questions that the author can answer ask directly on github to keep the conversation at one place
 
 ### pull request review checklist
 
-- [ ] do all tests work
-- [ ] do we need additional tests
-- [ ] Is there double code
-- [ ] all unnecessary comments removed for example left printouts
-- [ ] do the names make sense/ are intuitive, easy to understand
-- [ ] Are the naming conventions appropriate?
+- [ ] Do all tests work?
+- [ ] Do we need additional tests?
+- [ ] Is there double code?
+- [ ] All unnecessary comments removed? For example left printouts
+- [ ] Do the names make sense/ are intuitive, easy to understand?
 - [ ] Are there enough comments inline with the code?
-- [ ] can anything be simplified
-- [ ] test ui ⇒ different devices ⇒ any bugs 
+- [ ] Can anything be simplified?
+- [ ] test the feature local 
 - [ ] test also different browsers, sizes for ui bugs
