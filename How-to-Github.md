@@ -30,7 +30,7 @@ Guide to pull requests: https://www.atlassian.com/blog/git/written-unwritten-gui
 - [ ] unnecessary comments removed?
 - [ ] printout statements removed?
 - [ ] If you made backend changes: Did all tests have passed? Do you need to adjust some tests or write knew ones?
-- [ ] If you made frontend changes: Did you test the UI on different devices/ browsers (firefox, chrom, iphone, android phone)?
+- [ ] If you made frontend changes: Did you test the UI on different devices/ browsers (firefox, chrom, Safari, different smartphone sizes)
 - [ ] Is your code easy to understand or do you need to insert some comments?
 - [ ] explain the issue for the reviewer and your steps to solve the issue => makes it a lot more easy for the reviewer
 - [ ] label your pull request (frontend/ backend/ testing/ styling/ sql/...)
@@ -62,4 +62,6 @@ How to do a review in github: https://docs.github.com/en/github/collaborating-wi
 - [ ] Are there enough comments inline with the code?
 - [ ] Can anything be simplified?
 - [ ] test the feature local 
-- [ ] test also different browsers, sizes for ui bugs
+- [ ] test also different browsers (firefox, chrom, Safari, different smartphone sizes) for ui bugs
+
+ps. If you have any suggestions/ ideas to make this process better/ additional ressource links just edit the file and add it directly or ask on discord.
