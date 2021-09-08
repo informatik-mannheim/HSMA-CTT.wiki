@@ -36,6 +36,8 @@ Guide to pull requests: https://www.atlassian.com/blog/git/written-unwritten-gui
 - [ ] Label your pull request (frontend/ backend/ testing/ styling/ sql/...)
 - [ ] Open source message is included at the very beginning of every source code file
 - [ ] All imports have been organized, i.e. are up to date and all package imports are removed
+- [ ] Is the open source message included at the very beginning of every source code file?
+- [ ] Are all imports organized, i.e. are the imports up to date and have all package imports been removed?
 
 # pull request review
 
