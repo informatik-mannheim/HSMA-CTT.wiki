@@ -9,6 +9,7 @@
   - https://www.codecademy.com/articles/what-is-rest
 - Model View Controller
   - https://www.youtube.com/watch?v=DUg2SWWK18I
+- [Object-Relational Mapping](https://clousi.hs-mannheim.de/index.php/f/1276545)
 
 ## Used technologies
 All used technologies are listed [here](https://github.com/informatik-mannheim/HSMA-CTT/blob/dev/documentation.md#genutzte-technologien) but for the start these are the important ones:
