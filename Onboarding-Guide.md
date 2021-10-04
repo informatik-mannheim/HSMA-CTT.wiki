@@ -24,6 +24,7 @@ All used technologies are listed [here](https://github.com/informatik-mannheim/H
 
 ## Helpful intellij shortcuts
 * strg+f => search on the current file
+* strg+shift+f => search on all files in project
 * strg+alt+L => reformat file
 * strg+click => jump into method
 * strg + space => method suggestions
