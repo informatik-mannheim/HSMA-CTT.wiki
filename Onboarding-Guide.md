@@ -17,7 +17,7 @@ All used technologies are listed [here](https://github.com/informatik-mannheim/H
   - https://www.javatpoint.com/spring-boot-thymeleaf-view
   - https://www.baeldung.com/thymeleaf-in-spring-mvc
 - Spring Boot: To build the backend we use a java framework called Spring. On top of Spring lies the framework called Spring Boot which is actually Spring but comes with a lot of already configured configuration that makes it a lot more easy to create stand-alone Spring applications
-  - (What is Spring framework?)[https://www.instapaper.com/read/1450021974]
+  - [What is Spring framework?](https://www.instapaper.com/read/1450021974)
   - [Quick start guide](https://spring.io/quickstart)
   - [More in detail beginner tutorial](https://www.youtube.com/watch?v=9SGDpanrc8U)
   - [More in detail beginner tutorial](https://www.youtube.com/watch?v=vtPkZShrvXQ)
