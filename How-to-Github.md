@@ -8,7 +8,7 @@
 
 4. Create pull request - link that pull request to the respective issue
 
-5. Comment the respective issue and explain shortly how you solved the problem and what your thoughts were, so the reviewer has a better understanding 
+5. Comment the linked issue and explain shortly how you solved the problem and what your thoughts were, so the reviewer has a better understanding 
 
 6. Review pull request, request changes if necessary and implement requested changes
 
@@ -40,6 +40,7 @@ Guide to pull requests: https://www.atlassian.com/blog/git/written-unwritten-gui
 - [ ] All imports have been organized, i.e. are up to date and all package imports are removed
 - [ ] Is the open source message included at the very beginning of every source code file?
 - [ ] Are all imports organized, i.e. are the imports up to date and have all package imports been removed?
+- [ ] Is the problem solving process written down into the linked issue?
 
 # pull request review
 
