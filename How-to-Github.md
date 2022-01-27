@@ -6,13 +6,15 @@
 
 3. Write code, commit frequently, push changes to remote
 
-4. Create pull request
+4. Create pull request - link that pull request to the respective issue
 
-5. Review pull request, request changes if necessary and implement requested changes
+5. Comment the respective issue and explain shortly how you solved the problem and what your thoughts were, so the reviewer has a better understanding 
 
-6. Merge to dev
+6. Review pull request, request changes if necessary and implement requested changes
 
-7. Delete branch
+7. Merge to dev
+
+8. Delete branch
 
 ### Resources
 If your new to git here are some good resources to get to know the basics:
